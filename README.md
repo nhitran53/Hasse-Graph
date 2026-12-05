@@ -17,6 +17,15 @@ An ordinary Hasse graph connects cells through containment relationships. An aug
 
 This project investigates whether adding connections between shopping baskets that share products can improve missing-product prediction.
 
+## Research Paper
+
+**Everything Is Connected: A Survey of Hasse Graph
+Representations for Topological Deep Learning**
+
+Read the full paper:
+
+[View the Research Paper (PDF)](Hasse_Graph_Survey.pdf)
+
 ## Dataset
 
 The project uses the [UCI Online Retail dataset](https://archive.ics.uci.edu/dataset/352/online+retail), which contains transactions from a UK-based online retailer.
