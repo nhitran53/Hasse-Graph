@@ -1,0 +1,18 @@
+
+# Original retail dataset
+data/Online Retail.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local environment
+.env
+
+# macOS
+.DS_Store
+
+# Local backup files
+*_backup.py
+
