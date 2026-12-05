@@ -24,7 +24,7 @@ Representations for Topological Deep Learning**
 
 Read the full paper:
 
-[View the Research Paper (PDF)]([Hasse_Graph_Survey.pdf](Hasse_Graph%20%281%29.pdf.)
+[View the Research Paper (PDF)]([Hasse_Graph_Survey.pdf](Hasse_Graph%20%281%29.pdf)
 
 ## Dataset
 
