@@ -135,3 +135,30 @@ Python, pandas, NetworkX, TopoNetX, NumPy, SciPy, scikit-learn, and Matplotlib.
 ## Dataset Reference
 
 Chen, D. (2015). *Online Retail*. UCI Machine Learning Repository. https://doi.org/10.24432/C5BW33
+
+## References
+
+1. Bick, C., Gross, E., Harrington, H. A., & Schaub, M. T. (2023).
+   *What Are Higher-Order Networks?*
+   SIAM Review, 65(3), 686–731.
+   https://doi.org/10.1137/21M1414024
+
+2. Hajij, M., et al. (2022).
+   *Topological Deep Learning: Going Beyond Graph Data.*
+   arXiv:2206.00606.
+   https://arxiv.org/abs/2206.00606
+
+3. Hajij, M., et al. (2023).
+   *Combinatorial Complexes: Bridging the Gap Between Cell Complexes and Hypergraphs.*
+   57th Asilomar Conference on Signals, Systems, and Computers.
+   https://doi.org/10.1109/IEEECONF59524.2023.10477018
+
+4. Frantzen, F., et al. (2026).
+   *TopoEmbedX: A General Framework for Representation Learning on Topological Domains.*
+   arXiv:2609.37884.
+   https://arxiv.org/abs/2609.37884
+
+5. Chen, D. (2015).
+   *Online Retail.*
+   UCI Machine Learning Repository.
+   https://doi.org/10.24432/C5BW33
